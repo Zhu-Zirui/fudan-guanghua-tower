@@ -1,0 +1,16 @@
+# Blender 自动备份
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 构建脚本的临时输出（预览图默认写到仓库旁边的 _scratch/）
+_scratch/
